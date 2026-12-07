@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staircraft — Assembly Build Logs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{ --teal:#00A49C; --navy:#1A2B3C; --bg:#F4F6F6; --border:#D7DBDD; --dim:#5B6B75; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--navy); font-family:-apple-system,"Segoe UI",Arial,sans-serif; }
+  header{ background:var(--navy); padding:18px 18px 20px; }
+  .brand{ color:#fff; font-family:'Space Grotesk',Arial,sans-serif; font-weight:700; font-size:15px; letter-spacing:.14em; }
+  .brand span{ color:var(--teal); }
+  .subtitle{ color:#B7C2CA; font-size:12.5px; margin-top:2px; }
+  main{ max-width:760px; margin:0 auto; padding:28px 18px 40px; }
+  h1{ font-family:'Space Grotesk',Arial,sans-serif; font-size:22px; margin:0 0 6px; }
+  p.lead{ color:var(--dim); margin:0 0 22px; font-size:14px; }
+  .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; }
+  a.card{ display:block; background:#fff; border:1px solid var(--border); border-top:4px solid var(--teal); border-radius:8px;
+          padding:26px 22px; text-decoration:none; color:var(--navy); transition:transform .12s ease, box-shadow .12s ease; }
+  a.card:hover, a.card:focus-visible{ transform:translateY(-2px); box-shadow:0 8px 20px rgba(26,43,60,.12); outline:none; }
+  a.card h2{ font-family:'Space Grotesk',Arial,sans-serif; font-size:20px; margin:0 0 6px; }
+  a.card div{ color:var(--dim); font-size:13.5px; }
+  a.card .go{ margin-top:16px; color:var(--teal); font-weight:700; font-size:14px; }
+  footer{ text-align:center; color:var(--dim); font-size:11px; letter-spacing:.12em; padding-bottom:24px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">STAIR<span>CRAFT</span></div>
+  <div class="subtitle">Assembly build logs</div>
+</header>
+<main>
+  <h1>Which build log?</h1>
+  <p class="lead">Pick the assembly line you're logging or watching.</p>
+  <div class="grid">
+    <a class="card" href="index.html">
+      <h2>Stair assembly</h2>
+      <div>Log stair builds, see the shift dials and admin.</div>
+      <div class="go">Open stair build log &rarr;</div>
+    </a>
+    <a class="card" href="bullnose.html">
+      <h2>Bullnose assembly</h2>
+      <div>Log bullnose builds, see the shift dials and admin.</div>
+      <div class="go">Open bullnose build log &rarr;</div>
+    </a>
+  </div>
+</main>
+<footer>STAIRCRAFT · ASSEMBLY</footer>
+</body>
+</html>
